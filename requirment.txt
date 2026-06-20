@@ -1,0 +1,40 @@
+# Expense Tracker Application - Requirements
+
+## System Requirements
+- Java Development Kit (JDK) 8 or higher
+- Any text editor or IDE (VS Code, IntelliJ IDEA, Eclipse, NetBeans)
+- Minimum 50MB free disk space
+- Operating System: Windows/Linux/MacOS
+
+## Java Version
+- Minimum: Java 8
+- Recommended: Java 11 or higher
+
+## Required Java APIs/Libraries (Built-in)
+- java.util (Scanner, ArrayList, HashMap, Map)
+- java.io (BufferedReader, BufferedWriter, FileReader, FileWriter, File, IOException)
+- java.time (LocalDate, DateTimeFormatter)
+- java.util.stream (Stream API)
+- java.util.Comparator
+
+## External Dependencies
+- None (Uses only Java Standard Library)
+
+## IDE Setup (Optional)
+- IntelliJ IDEA Community Edition
+- Eclipse IDE for Java Developers
+- Visual Studio Code with Java Extension Pack
+- NetBeans IDE
+
+## Installation Steps
+1. Install JDK 8 or higher
+2. Set JAVA_HOME environment variable
+3. Add Java bin directory to PATH
+4. Verify installation: java -version
+
+## File Permissions Required
+- Read/Write access to project directory (for expenses.txt file)
+
+## Memory Requirements
+- Minimum RAM: 256MB
+- Recommended RAM: 512MB or higher
